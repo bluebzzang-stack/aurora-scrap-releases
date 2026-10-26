@@ -16,6 +16,19 @@ Start free with **2 workspaces, up to 1 GB each**. Paid licenses are sold separa
 
 Saving results depend on the site's access restrictions, dynamic content, and chosen format. Check the saved text and images, and test offline access before relying on an archive.
 
+## Choose a guide for your next task
+
+Start with the task you need: save your first reference, choose a format and check the saved result, or compare three references for a design decision.
+
+| Language | First save and notes | Format choice and result checks | Compare references | Saved-result checklist |
+| --- | --- | --- | --- | --- |
+| English | [Save and take notes](https://scrap.waple.net/guides/en/) | [Choose PDF, PNG or HTML](https://scrap.waple.net/guides/en/choose-save-format/) | [Compare three pages](https://scrap.waple.net/guides/en/compare-references/) | [Download TXT](https://scrap.waple.net/guides/en/choose-save-format/saved-result-checklist.txt) |
+| 한국어 | [첫 저장과 메모](https://scrap.waple.net/guides/ko/) | [형식 선택과 결과 확인](https://scrap.waple.net/guides/ko/choose-save-format/) | [참고 자료 세 개 비교](https://scrap.waple.net/guides/ko/compare-references/) | [점검표 TXT](https://scrap.waple.net/guides/ko/choose-save-format/saved-result-checklist.txt) |
+| 日本語 | [最初の保存とメモ](https://scrap.waple.net/guides/ja/) | [形式の選択と結果確認](https://scrap.waple.net/guides/ja/choose-save-format/) | [参考ページを3つ比較](https://scrap.waple.net/guides/ja/compare-references/) | [チェックリスト TXT](https://scrap.waple.net/guides/ja/choose-save-format/saved-result-checklist.txt) |
+| 简体中文 | [首次保存与笔记](https://scrap.waple.net/guides/zh/) | [选择格式并检查结果](https://scrap.waple.net/guides/zh/choose-save-format/) | [比较三个参考页面](https://scrap.waple.net/guides/zh/compare-references/) | [检查清单 TXT](https://scrap.waple.net/guides/zh/choose-save-format/saved-result-checklist.txt) |
+
+The saved-result checklist is a separate, free plain-text download; no account or purchase is required. Fill it in yourself to record the content you checked, missing parts, and what to save again. It does not automatically test or score files, and saving a file does not guarantee complete offline functionality. The existing ZIP kit below still contains the eight research-note and comparison worksheets; this new checklist is not included in that ZIP.
+
 ## Save your first research reference
 
 The guides include a saving walkthrough and a downloadable research-note template. The template is a note you fill in yourself.
